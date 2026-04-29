@@ -1,0 +1,8 @@
+  version: '3.8' #declarar a versao
+
+  services:
+    frontend:
+      container_name: frontend #aqui passamos o nome do container
+      image: nginx #a imagem que ele vai utilizar
+      ports: 
+        - "8084:80" #podemos setar a porta na qual ele vai usar
